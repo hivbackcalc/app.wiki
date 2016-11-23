@@ -1,4 +1,10 @@
-**ULTIMATELY, PORT OVER TO ISSUES**
+# START HERE
+
+1. Go through these items and update status - some of these are complete
+
+2. Organize (here) into Milestones/Labels and Issues
+
+3. Catalogue as Issues and arrange on a Project board to guide the work flow
 
 # Urgent
 
@@ -7,16 +13,17 @@
 2. Sync manual and website with local main app
 
 3. Report does not run in main app - because word_styles is missing? 
-	
-	Warning in normalizePath("report.Rmd") :
+
+`Warning in normalizePath("report.Rmd") :
 	  path[1]="report.Rmd": No such file or directory
 	Warning in normalizePath("word_styles.docx") :
 	  path[1]="word_styles.docx": No such file or directory
 	Warning in normalizePath(path, winslash = winslash, mustWork = mustWork) :
-	  path[1]="report.Rmd": No such file or directory
+	  path[1]="report.Rmd": No such file or directory`	
 	
-	Get this error running the demo app for a 2nd time in the same R session:
-	Error : all(sapply(list(wrap, sep, copula), function(x) is.character(x) &&  .... is not TRUE
+Get this error running the demo app for a 2nd time in the same R session:
+
+`Error : all(sapply(list(wrap, sep, copula), function(x) is.character(x) &&  .... is not TRUE`
 	
 3. Where does format_eHARS() go wrong for pre-formatted data?  See negative TID in the DC report that's not eHARS (Dropbox -> Users)
 
